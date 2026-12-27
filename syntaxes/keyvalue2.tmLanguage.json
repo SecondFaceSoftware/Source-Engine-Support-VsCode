@@ -18,7 +18,7 @@
 	],
 	"repository": {
 		"header": {
-			"name": "namespace.keyvalue2",
+			"name": "keyword.control.keyvalue2",
 			"match": "<!--.+-->"
 		},
 		"comment": {
