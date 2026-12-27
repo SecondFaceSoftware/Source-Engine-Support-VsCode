@@ -6,6 +6,17 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 Versioning adheres to a loose semver scheme.
 
+## [1.5.0]
+
+**General**
+- Added initial grammar for KeyValue 2 (DMX)
+- Added initial grammar for KeyValue 3
+- KeyValue 1 files now highlight boolean values using the boolean scope instead of the numeric scope
+
+**VMT**
+- Added more shader parameter info mostly related to Strata Source PBR
+
+
 ## [1.4.0]
 
 **VMT**
