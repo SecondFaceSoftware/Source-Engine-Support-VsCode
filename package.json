@@ -116,6 +116,19 @@
                 ]
             },
             {
+                "id": "keyvalue3",
+                "configuration": "./lang-config-kv.json",
+                "aliases": [
+                    "Valve KeyValue 3",
+                    "keyvalue3",
+                    "KV3"
+                ],
+                "firstLine": "<!-- kv3 encoding:text:.+-->",
+                "extensions": [
+                    ".kv3"
+                ]
+            },
+            {
                 "id": "vmt",
                 "configuration": "./lang-config-kv.json",
                 "aliases": [
@@ -240,6 +253,11 @@
                 "language": "keyvalue2",
                 "scopeName": "source.kv2",
                 "path": "./syntaxes/keyvalue2.tmLanguage.json"
+            },
+            {
+                "language": "keyvalue3",
+                "scopeName": "source.kv3",
+                "path": "./syntaxes/keyvalue3.tmLanguage.json"
             },
             {
                 "language": "soundscript",
